@@ -36,3 +36,7 @@ x1<-predict(rf,testing3[,-53])
 5. Results are analyzed using confusion matrix. 99.18% accuracy is observed
 
 6. Data is also trained on GBM to compare its performance with random forest. Using GBM, 96.1% accuracy is obtained and it is less than random forest. Hence random forest is the preferred prediction alogorithm for this data.
+
+7. Random forest algorithm was run on the 20 test sets in the file "pml-testing.csv". All 20 predictions were correct and I was awarded 20 points in the quiz
+
+`B A B A A E D B A A B C B A E E A B B B`
